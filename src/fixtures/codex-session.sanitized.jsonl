@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-14T11:59:53Z", "type": "session_meta", "payload": {"id": "00000000-0000-4000-8000-000000000001", "cwd": "C:\\work\\demo", "source": "cli"}}
+{"timestamp": "2026-12-14T11:59:59Z", "type": "turn_context", "payload": {"cwd": "C:\\work\\demo", "model": "codex-fixture-model"}}
+{"timestamp": "2026-12-14T12:00:00Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "Revisar a importação de tarefas"}]}}
+{"timestamp": "2026-12-14T12:00:00Z", "type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "UserMessage", "id": "user-1", "content": [{"type": "text", "text": "Revisar a importação de tarefas", "text_elements": []}]}}}
+{"timestamp": "2026-12-14T12:00:15Z", "type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "command-1", "cwd": "C:\\work\\demo", "status": "completed", "command": ["rg", "tasks", "src"], "parsed_cmd": [{"type": "read", "cmd": "rg tasks src", "name": "tasks.ts", "path": "C:\\work\\demo\\src\\tasks.ts"}]}}}
+{"timestamp": "2026-12-14T12:00:23Z", "type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "FileChange", "id": "change-1", "status": "completed", "changes": {"C:\\work\\demo\\src\\import.ts": {"type": "Update", "unified_diff": "[redigido]", "move_path": null}}}}}
+{"timestamp": "2026-12-14T12:00:35Z", "type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "McpToolCall", "id": "tool-1", "server": "fixture", "tool": "inspect", "status": "completed"}}}
+{"timestamp": "2026-12-14T12:00:36Z", "type": "token_usage_record", "payload": {"model": "codex-fixture-model"}}
+{"timestamp": "2026-12-14T12:00:45Z", "type": "response_item", "payload": {"type": "message", "role": "assistant", "phase": "final_answer", "content": [{"type": "output_text", "text": "A importação foi revisada."}]}}

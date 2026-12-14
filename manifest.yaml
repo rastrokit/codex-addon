@@ -1,0 +1,22 @@
+id: rastrokit-codex
+name: Codex
+version: 0.1.0
+capabilities:
+  - observer
+author: Rastro
+shortDescription: Mostra sessões do Codex no Observar, com histórico e atividade recente.
+description: Lê os arquivos JSONL locais do Codex e agrupa pedidos, comandos e arquivos em blocos de interação.
+iconUrl: https://raw.githubusercontent.com/rastrokit/codex-addon/main/src/icon.svg
+sourceUrl: https://github.com/rastrokit/codex-addon
+homepage: https://github.com/rastrokit/codex-addon#readme
+tags:
+  - codex
+  - ai-agents
+  - observer
+tier: free
+main: dist/index.js
+requiredApiVersion: '>=0.20.0'
+releaseDate: '2026-12-14'
+changelog:
+  - Versão inicial com histórico local e atividade recente do Codex.
+packages: []
