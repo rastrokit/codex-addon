@@ -1,5 +1,11 @@
 # @rastrokit/codex-addon
 
+## 0.1.3
+
+### Patch Changes
+
+- 4d78b68: Update @rastrokit/sdk dependency to ^0.21.0.
+
 ## 0.1.2
 
 ### Patch Changes
