@@ -1,6 +1,6 @@
 id: rastrokit-codex
 name: Codex
-version: 0.1.4
+version: 0.1.5
 capabilities:
   - observer
 author: Rastro
@@ -15,16 +15,24 @@ tags:
   - observer
 tier: free
 main: dist/index.js
-downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.4/rastrokit-codex-0.1.4.tladdon
+downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.5/rastrokit-codex-0.1.5.tladdon
 requiredApiVersion: '>=0.23.0'
-releaseDate: '2026-12-19'
+releaseDate: '2026-12-30'
 changelog:
   - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
 packages:
+  - version: 0.1.5
+    requiredApiVersion: '>=0.23.0'
+    releaseDate: '2026-12-30'
+    downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.5/rastrokit-codex-0.1.5.tladdon
+    sha256: 10114e85013c6263142024ec38aa09fc31105f5b700efb016fdb41cc4be1facb
+    size: 579215
+    changelog:
+      - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
   - version: 0.1.4
+    downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.4/rastrokit-codex-0.1.4.tladdon
     requiredApiVersion: '>=0.22.0'
     releaseDate: '2026-12-19'
-    downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.4/rastrokit-codex-0.1.4.tladdon
     sha256: e7f2f39c82fc42318ef72a7f5a6c622568df9506c77338823ce03f2aadad40b8
     size: 553351
     changelog:
@@ -53,5 +61,5 @@ packages:
     size: 551526
     changelog:
       - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
-sha256: e7f2f39c82fc42318ef72a7f5a6c622568df9506c77338823ce03f2aadad40b8
-size: 553351
+sha256: 10114e85013c6263142024ec38aa09fc31105f5b700efb016fdb41cc4be1facb
+size: 579215
