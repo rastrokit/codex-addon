@@ -1,6 +1,6 @@
 {
   "name": "@rastrokit/codex-addon",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "Addon oficial do Rastro para observar sessÃƒÂµes locais do Codex.",
   "author": "Rastro <no-reply@rastrokit.dev>",
