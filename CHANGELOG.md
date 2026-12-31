@@ -1,5 +1,11 @@
 # @rastrokit/codex-addon
 
+## 0.1.6
+
+### Patch Changes
+
+- fa3d467: Fix corrupted accented text in the addon catalog descriptions.
+
 ## 0.1.5
 
 ### Patch Changes
