@@ -4,8 +4,8 @@ version: 0.1.5
 capabilities:
   - observer
 author: Rastro
-shortDescription: Mostra sessÃµes do Codex no Observar, com histÃ³rico e atividade recente.
-description: LÃª os arquivos JSONL locais do Codex e agrupa pedidos, comandos e arquivos em blocos de interaÃ§Ã£o.
+shortDescription: Mostra sessões do Codex no Observar, com histórico e atividade recente.
+description: Lê os arquivos JSONL locais do Codex e agrupa pedidos, comandos e arquivos em blocos de interação.
 iconUrl: https://raw.githubusercontent.com/rastrokit/codex-addon/main/src/icon.svg
 sourceUrl: https://github.com/rastrokit/codex-addon
 homepage: https://github.com/rastrokit/codex-addon#readme
@@ -19,7 +19,7 @@ downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.5/r
 requiredApiVersion: '>=0.23.0'
 releaseDate: '2026-12-30'
 changelog:
-  - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
+  - Versão inicial com histórico local e atividade recente do Codex.
 packages:
   - version: 0.1.5
     requiredApiVersion: '>=0.23.0'
@@ -28,7 +28,7 @@ packages:
     sha256: 10114e85013c6263142024ec38aa09fc31105f5b700efb016fdb41cc4be1facb
     size: 579215
     changelog:
-      - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
+      - Versão inicial com histórico local e atividade recente do Codex.
   - version: 0.1.4
     downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.4/rastrokit-codex-0.1.4.tladdon
     requiredApiVersion: '>=0.22.0'
@@ -36,7 +36,7 @@ packages:
     sha256: e7f2f39c82fc42318ef72a7f5a6c622568df9506c77338823ce03f2aadad40b8
     size: 553351
     changelog:
-      - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
+      - Versão inicial com histórico local e atividade recente do Codex.
   - version: 0.1.3
     downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.3/rastrokit-codex-0.1.3.tladdon
     requiredApiVersion: '>=0.21.0'
@@ -44,7 +44,7 @@ packages:
     sha256: ed15007fe7d0330486d6b5f418ef07d76d0ffbe5045902358c56d27cdfa82705
     size: 553180
     changelog:
-      - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
+      - Versão inicial com histórico local e atividade recente do Codex.
   - version: 0.1.2
     downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.2/rastrokit-codex-0.1.2.tladdon
     requiredApiVersion: '>=0.20.0'
@@ -52,7 +52,7 @@ packages:
     sha256: ada13d15a4d711a26b616648b1ef80dea97618dab634252c305f4d4313bcefca
     size: 552634
     changelog:
-      - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
+      - Versão inicial com histórico local e atividade recente do Codex.
   - version: 0.1.1
     downloadUrl: https://github.com/rastrokit/codex-addon/releases/download/v0.1.1/rastrokit-codex-0.1.1.tladdon
     requiredApiVersion: '>=0.20.0'
@@ -60,6 +60,6 @@ packages:
     sha256: 2200c4e8b0520dd63fa3e6577223da5a0916a5d29c60acfc8294f1e2741b04b0
     size: 551526
     changelog:
-      - VersÃ£o inicial com histÃ³rico local e atividade recente do Codex.
+      - Versão inicial com histórico local e atividade recente do Codex.
 sha256: 10114e85013c6263142024ec38aa09fc31105f5b700efb016fdb41cc4be1facb
 size: 579215
